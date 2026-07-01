@@ -1,0 +1,128 @@
+canonical_identifier: bkk:krp/KR6v0319/B/v1
+canonical_location: https://kanripo.org/bkk/KR6v0319/B/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 隨念三寶經淺說
+  identifiers:
+    krp: KR6v0319
+    cbeta: B07n0020
+    cbeta_old_id: B07n0020
+    authorityid: CA0006104
+    json_key: B0020
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B07/B07n0020.xml
+    old_id: B07n0020
+  edition:
+    short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0319_000-B.yaml, hash: 'sha256:3bfc6b3dae5d825dec693d5f57a1dd7847e628a687b039496c4b8ddfdf38264d'}
+  - {seq: 1, filename: KR6v0319_001-B.yaml, hash: 'sha256:f9ad5cd44c9328b3d90394209d2293bc306570bc10219805da6c57efc7c5b2e5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0319_000-B.markers.yaml, hash: 'sha256:24f69df3851e155e0695288f07e9402f54b000f99d82ca6d5d11a462ef8f0d4e'}
+  - {seq: 1, role: markers, filename: assets/KR6v0319_001-B.markers.yaml, hash: 'sha256:53c12c2a535ffc71ed83d153175be420d1c5b2b8e3454d08cd7a38a899366791'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0319_B_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 隨念三寶經
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0319_B_000-mulu-2
+    span:
+    - front
+    - 15
+    - 15
+  label: 隨念佛經
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0319_B_000-mulu-3
+    span:
+    - front
+    - 235
+    - 235
+  label: 隨念法經
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0319_B_000-mulu-4
+    span:
+    - front
+    - 323
+    - 323
+  label: 隨念僧經
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0319_B_000-mulu-5
+    span:
+    - front
+    - 366
+    - 366
+  label: 序言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0319_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 8522
+  label: 隨念三寶經淺說
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0319_B_001-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 隨念佛經淺說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0319_B_001-mulu-2
+    span:
+    - body
+    - 5272
+    - 5272
+  label: 隨念法經淺說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0319_B_001-mulu-3
+    span:
+    - body
+    - 6979
+    - 6979
+  label: 隨念僧經淺說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0319_B_001-mulu-4
+    span:
+    - body
+    - 8239
+    - 8239
+  label: 後記
+  type: mulu
+  level: 1
+hash: sha256:d42f155466e4933b97847319cccd2f0ebbe77006ffe6616b6436526fc217e006
