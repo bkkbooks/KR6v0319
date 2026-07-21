@@ -18,17 +18,17 @@ editions:
 - short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0319_000.yaml, hash: 'sha256:45f5d10dd080171b52a5e343a74244f38ba92e7efbdbdae4c6f7b70a7ea20d30'}
+  - {seq: 0, filename: KR6v0319_000.yaml, hash: 'sha256:7ebfd4c2abf6ac39cf62380703a792ccf8bb59ee54dd41e94ca3cfcffddd6634'}
   - {seq: 1, filename: KR6v0319_001.yaml, hash: 'sha256:7d69a0a55aff76be7396328eaccea704ed9f9b4f248471a2f96675bcb487b66d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0319_000.markers.yaml, hash: 'sha256:195c16dbec10c2e259c5393196bdeb1ba3bd6abf6580fe791d6ba8ea43ce6755'}
+  - {seq: 0, role: markers, filename: assets/KR6v0319_000.markers.yaml, hash: 'sha256:74aa085a48f14ff2fc1df71c5703e42e41b63f728990ce67ba89a766ab795013'}
   - {seq: 1, role: markers, filename: assets/KR6v0319_001.markers.yaml, hash: 'sha256:0849a645b810e7043bf29fcc9dff191fefc3b12bd09d74bc7f39742ff642f591'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0319_B_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 隨念三寶經
@@ -38,7 +38,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0319_B_000-mulu-2
     span:
-    - front
+    - body
     - 15
     - 15
   label: 隨念佛經
@@ -48,7 +48,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0319_B_000-mulu-3
     span:
-    - front
+    - body
     - 235
     - 235
   label: 隨念法經
@@ -58,7 +58,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0319_B_000-mulu-4
     span:
-    - front
+    - body
     - 323
     - 323
   label: 隨念僧經
@@ -68,7 +68,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0319_B_000-mulu-5
     span:
-    - front
+    - body
     - 366
     - 366
   label: 序言
@@ -124,7 +124,7 @@ table_of_contents:
   label: 後記
   type: mulu
   level: 1
-hash: sha256:6263ecd02073d04f91e054b6e22b7bbf6127ce32e75568a1aae938ffe1f57064
+hash: sha256:9e22243a6a3f7ffa96c348c8fec22c639c439a4959b739c4beeb7b4322d446ad
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
